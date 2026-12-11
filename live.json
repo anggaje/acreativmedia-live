@@ -1,0 +1,62 @@
+{
+  "checked_at_wib": "2026-12-11T11:35:56+07:00",
+  "checked_at_utc": "2026-12-11T04:35:56+00:00",
+  "live_count": 1,
+  "channels": [
+    {
+      "name": "Badan Komunikasi Pemerintah RI",
+      "handle": "@bakom_ri",
+      "channel_id": "UCA6rMp8TBOQ6TncOYg-kNNg",
+      "channel_url": "https://www.youtube.com/channel/UCA6rMp8TBOQ6TncOYg-kNNg",
+      "is_live": false,
+      "live_title": null,
+      "video_id": null,
+      "live_url": null,
+      "error": null
+    },
+    {
+      "name": "Sekretariat Presiden",
+      "handle": "@SekretariatPresiden",
+      "channel_id": "UC_m_NBgf7ieJBHzb6vvJC5A",
+      "channel_url": "https://www.youtube.com/channel/UC_m_NBgf7ieJBHzb6vvJC5A",
+      "is_live": false,
+      "live_title": null,
+      "video_id": null,
+      "live_url": null,
+      "error": null
+    },
+    {
+      "name": "DPR RI",
+      "handle": "@DPRRIOfficial",
+      "channel_id": "UCejL25NjyNxlMR0JqlFX4Dg",
+      "channel_url": "https://www.youtube.com/channel/UCejL25NjyNxlMR0JqlFX4Dg",
+      "is_live": true,
+      "live_title": "BREAKING NEWS - PEMILIHAN, PENETAPAN DAN PELANTIKAN WAKIL PRESIDEN RI 2026-12-11 04:36",
+      "video_id": "4OrbSBos_A0",
+      "live_url": "https://www.youtube.com/watch?v=4OrbSBos_A0",
+      "error": null
+    },
+    {
+      "name": "Kementerian Komunikasi dan Digital",
+      "handle": "@kemkomdigitv",
+      "channel_id": "UC6673kwtPekbPTJgRsTSizQ",
+      "channel_url": "https://www.youtube.com/channel/UC6673kwtPekbPTJgRsTSizQ",
+      "is_live": false,
+      "live_title": null,
+      "video_id": null,
+      "live_url": null,
+      "error": null
+    },
+    {
+      "name": "Kementerian Sekretariat Negara RI",
+      "handle": "@KementerianSekretariatNegaraRI",
+      "channel_id": "UCUZIgAVuVq_YEUeOAxwrlTQ",
+      "channel_url": "https://www.youtube.com/channel/UCUZIgAVuVq_YEUeOAxwrlTQ",
+      "is_live": false,
+      "live_title": null,
+      "video_id": null,
+      "live_url": null,
+      "error": null
+    }
+  ]
+}
