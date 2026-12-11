@@ -1,7 +1,7 @@
 {
-  "checked_at_wib": "2026-12-11T18:41:12+07:00",
-  "checked_at_utc": "2026-12-11T11:41:12+00:00",
-  "live_count": 1,
+  "checked_at_wib": "2026-12-11T20:56:51+07:00",
+  "checked_at_utc": "2026-12-11T13:56:51+00:00",
+  "live_count": 0,
   "channels": [
     {
       "name": "Badan Komunikasi Pemerintah RI",
@@ -19,10 +19,10 @@
       "handle": "@SekretariatPresiden",
       "channel_id": "UC_m_NBgf7ieJBHzb6vvJC5A",
       "channel_url": "https://www.youtube.com/channel/UC_m_NBgf7ieJBHzb6vvJC5A",
-      "is_live": true,
-      "live_title": "LIVE: Presiden Prabowo Pimpin SKP usai Pelantikan Wapres Sisa Masa Jabatan 2024-2029, 11 Des 2026 2026-12-11 11:41",
-      "video_id": "MNp4C-mggpY",
-      "live_url": "https://www.youtube.com/watch?v=MNp4C-mggpY",
+      "is_live": false,
+      "live_title": null,
+      "video_id": null,
+      "live_url": null,
       "error": null
     },
     {
