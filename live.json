@@ -1,1 +1,62 @@
-ewogICJjaGVja2VkX2F0X3dpYiI6ICIyMDI2LTEyLTExVDEyOjU5OjAyKzA3OjAwIiwKICAiY2hlY2tlZF9hdF91dGMiOiAiMjAyNi0xMi0xMVQwNTo1OTowMiswMDowMCIsCiAgImxpdmVfY291bnQiOiAxLAogICJjaGFubmVscyI6IFsKICAgIHsKICAgICAgIm5hbWUiOiAiQmFkYW4gS29tdW5pa2FzaSBQZW1lcmludGFoIFJJIiwKICAgICAgImhhbmRsZSI6ICJAYmFrb21fcmkiLAogICAgICAiY2hhbm5lbF9pZCI6ICJVQ0E2ck1wOFRCT1E2VG5jT1lnLWtOTmciLAogICAgICAiY2hhbm5lbF91cmwiOiAiaHR0cHM6Ly93d3cueW91dHViZS5jb20vY2hhbm5lbC9VQ0E2ck1wOFRCT1E2VG5jT1lnLWtOTmciLAogICAgICAiaXNfbGl2ZSI6IGZhbHNlLAogICAgICAibGl2ZV90aXRsZSI6IG51bGwsCiAgICAgICJ2aWRlb19pZCI6IG51bGwsCiAgICAgICJsaXZlX3VybCI6IG51bGwsCiAgICAgICJlcnJvciI6IG51bGwKICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogIlNla3JldGFyaWF0IFByZXNpZGVuIiwKICAgICAgImhhbmRsZSI6ICJAU2VrcmV0YXJpYXRQcmVzaWRlbiIsCiAgICAgICJjaGFubmVsX2lkIjogIlVDX21fTkJnZjdpZUpCSHpiNnZ2SkM1QSIsCiAgICAgICJjaGFubmVsX3VybCI6ICJodHRwczovL3d3dy55b3V0dWJlLmNvbS9jaGFubmVsL1VDX21fTkJnZjdpZUpCSHpiNnZ2SkM1QSIsCiAgICAgICJpc19saXZlIjogZmFsc2UsCiAgICAgICJsaXZlX3RpdGxlIjogbnVsbCwKICAgICAgInZpZGVvX2lkIjogbnVsbCwKICAgICAgImxpdmVfdXJsIjogbnVsbCwKICAgICAgImVycm9yIjogbnVsbAogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAiRFBSIFJJIiwKICAgICAgImhhbmRsZSI6ICJARFBSUklPZmZpY2lhbCIsCiAgICAgICJjaGFubmVsX2lkIjogIlVDZWpMMjVOanlOeGxNUjBKcWxGWDREZyIsCiAgICAgICJjaGFubmVsX3VybCI6ICJodHRwczovL3d3dy55b3V0dWJlLmNvbS9jaGFubmVsL1VDZWpMMjVOanlOeGxNUjBKcWxGWDREZyIsCiAgICAgICJpc19saXZlIjogdHJ1ZSwKICAgICAgImxpdmVfdGl0bGUiOiAiQlJFQUtJTkcgTkVXUyAtIFBFTUlMSUhBTiwgUEVORVRBUEFOIERBTiBQRUxBTlRJS0FOIFdBS0lMIFBSRVNJREVOIFJJIDIwMjYtMTItMTEgMDU6NTkiLAogICAgICAidmlkZW9faWQiOiAiNE9yYlNCb3NfQTAiLAogICAgICAibGl2ZV91cmwiOiAiaHR0cHM6Ly93d3cueW91dHViZS5jb20vd2F0Y2g/dj00T3JiU0Jvc19BMCIsCiAgICAgICJlcnJvciI6IG51bGwKICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogIktlbWVudGVyaWFuIEtvbXVuaWthc2kgZGFuIERpZ2l0YWwiLAogICAgICAiaGFuZGxlIjogIkBrZW1rb21kaWdpdHYiLAogICAgICAiY2hhbm5lbF9pZCI6ICJVQzY2NzNrd3RQZWtiUFRKZ1JzVFNpelEiLAogICAgICAiY2hhbm5lbF91cmwiOiAiaHR0cHM6Ly93d3cueW91dHViZS5jb20vY2hhbm5lbC9VQzY2NzNrd3RQZWtiUFRKZ1JzVFNpelEiLAogICAgICAiaXNfbGl2ZSI6IGZhbHNlLAogICAgICAibGl2ZV90aXRsZSI6IG51bGwsCiAgICAgICJ2aWRlb19pZCI6IG51bGwsCiAgICAgICJsaXZlX3VybCI6IG51bGwsCiAgICAgICJlcnJvciI6IG51bGwKICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogIktlbWVudGVyaWFuIFNla3JldGFyaWF0IE5lZ2FyYSBSSSIsCiAgICAgICJoYW5kbGUiOiAiQEtlbWVudGVyaWFuU2VrcmV0YXJpYXROZWdhcmFSSSIsCiAgICAgICJjaGFubmVsX2lkIjogIlVDVVpJZ0FWdVZxX1lFVWVPQXh3cmxUUSIsCiAgICAgICJjaGFubmVsX3VybCI6ICJodHRwczovL3d3dy55b3V0dWJlLmNvbS9jaGFubmVsL1VDVVpJZ0FWdVZxX1lFVWVPQXh3cmxUUSIsCiAgICAgICJpc19saXZlIjogZmFsc2UsCiAgICAgICJsaXZlX3RpdGxlIjogbnVsbCwKICAgICAgInZpZGVvX2lkIjogbnVsbCwKICAgICAgImxpdmVfdXJsIjogbnVsbCwKICAgICAgImVycm9yIjogbnVsbAogICAgfQogIF0KfQo=
+{
+  "checked_at_wib": "2026-12-11T13:06:57+07:00",
+  "checked_at_utc": "2026-12-11T06:06:57+00:00",
+  "live_count": 1,
+  "channels": [
+    {
+      "name": "Badan Komunikasi Pemerintah RI",
+      "handle": "@bakom_ri",
+      "channel_id": "UCA6rMp8TBOQ6TncOYg-kNNg",
+      "channel_url": "https://www.youtube.com/channel/UCA6rMp8TBOQ6TncOYg-kNNg",
+      "is_live": false,
+      "live_title": null,
+      "video_id": null,
+      "live_url": null,
+      "error": null
+    },
+    {
+      "name": "Sekretariat Presiden",
+      "handle": "@SekretariatPresiden",
+      "channel_id": "UC_m_NBgf7ieJBHzb6vvJC5A",
+      "channel_url": "https://www.youtube.com/channel/UC_m_NBgf7ieJBHzb6vvJC5A",
+      "is_live": false,
+      "live_title": null,
+      "video_id": null,
+      "live_url": null,
+      "error": null
+    },
+    {
+      "name": "DPR RI",
+      "handle": "@DPRRIOfficial",
+      "channel_id": "UCejL25NjyNxlMR0JqlFX4Dg",
+      "channel_url": "https://www.youtube.com/channel/UCejL25NjyNxlMR0JqlFX4Dg",
+      "is_live": true,
+      "live_title": "BREAKING NEWS - PEMILIHAN, PENETAPAN DAN PELANTIKAN WAKIL PRESIDEN RI 2026-12-11 13:07",
+      "video_id": "4OrbSBos_A0",
+      "live_url": "https://www.youtube.com/watch?v=4OrbSBos_A0",
+      "error": null
+    },
+    {
+      "name": "Kementerian Komunikasi dan Digital",
+      "handle": "@kemkomdigitv",
+      "channel_id": "UC6673kwtPekbPTJgRsTSizQ",
+      "channel_url": "https://www.youtube.com/channel/UC6673kwtPekbPTJgRsTSizQ",
+      "is_live": false,
+      "live_title": null,
+      "video_id": null,
+      "live_url": null,
+      "error": null
+    },
+    {
+      "name": "Kementerian Sekretariat Negara RI",
+      "handle": "@KementerianSekretariatNegaraRI",
+      "channel_id": "UCUZIgAVuVq_YEUeOAxwrlTQ",
+      "channel_url": "https://www.youtube.com/channel/UCUZIgAVuVq_YEUeOAxwrlTQ",
+      "is_live": false,
+      "live_title": null,
+      "video_id": null,
+      "live_url": null,
+      "error": null
+    }
+  ]
+}
